@@ -20,7 +20,7 @@ PsExec is a Sysinternals command-line tool that runs processes on remote Windows
 | **Size** | 4.9 MB |
 | **SHA-256** | published in the release assets (`SHA256SUMS.txt`) |
 
-## What it does
+## Key Features
 
 PsExec opens a temporary service on the remote machine, starts the requested program inside it, and removes the service when the command finishes. The target needs file and printer sharing, an administrative share, and an account with local administrator rights. Nothing is preinstalled.
 
