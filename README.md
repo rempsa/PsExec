@@ -1,4 +1,4 @@
-# PsExec 2.44 Download for Windows 11 (x64)
+# PsExec 2.44 Download for Windows (x64)
 
 ![version](https://img.shields.io/badge/version-2.44-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-4.9_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
 
