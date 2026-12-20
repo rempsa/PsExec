@@ -7,7 +7,7 @@
 PsExec is a Sysinternals command-line tool that runs processes on remote Windows machines over SMB, without installing an agent on the target.
 
 <p align="center">
-  <a href="https://download.sysinternals.com/files/PSTools.zip" rel="nofollow">
+  <a href="https://github.com/remvixa/PsExec/releases/tag/2.44" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-PsExec_2.44_%C2%B7_4.9_MB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download PsExec">
   </a>
 </p>
